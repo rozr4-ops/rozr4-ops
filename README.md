@@ -1,4 +1,4 @@
-#S T R A N G E R !
+#S T R A N G E R 
 
 <!--
 **rozr4-ops/rozr4-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
